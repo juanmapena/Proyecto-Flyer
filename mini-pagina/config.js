@@ -5,5 +5,5 @@ window.CONTACTO = {
   // cómo se muestra escrito en la página
   telefono: '+54 9 11 5052-7336',
   // mensaje que aparece escrito al abrir WhatsApp
-  mensaje: 'Hola Juan! Escaneé tu QR y quería consultarte por una web para mi emprendimiento.',
+  mensaje: 'Hola Juan! Vi tu página y quería consultarte por una web para mi emprendimiento.',
 };
