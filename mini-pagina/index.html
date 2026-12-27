@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>jpena dev. | Webs y automatizaciones</title>
-  <meta name="description" content="Páginas web a medida y automatizaciones para emprendimientos y negocios. Mirá algunos proyectos y consultame." />
+  <title>jpena dev.</title>
+  <meta name="description" content="Páginas web a medida y automatizaciones para negocios y emprendimientos: cartas con pedidos por WhatsApp, turnos online, catálogos y respuestas automáticas." />
   <meta name="theme-color" content="#F6F7FB" />
-  <meta property="og:title" content="Webs y automatizaciones a medida" />
-  <meta property="og:description" content="Mirá algunos proyectos y escalá tu negocio." />
+  <meta property="og:title" content="Webs y automatizaciones para tu negocio" />
+  <meta property="og:description" content="Cartas con pedidos por WhatsApp, turnos online, catálogos y respuestas automáticas. Mirá proyectos reales y consultame." />
   <meta property="og:image" content="img/cyber-compu.webp" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231a73e8'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="img/favicon-180.png" />
   <link rel="preload" href="fonts/poppins-700.woff" as="font" type="font/woff" crossorigin />
   <link rel="preload" href="fonts/geist.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="style.css" />
@@ -17,33 +18,185 @@
   <script src="main.js" defer></script>
 </head>
 <body>
-  <nav class="nav">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></g></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M6 2.8h8.5L19 7.3v13.9H6z"/><path d="M9 11h7M9 14.5h7M9 18h7M12.5 11v7"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.6 6.6 8.4 6.4 8.4-6.4"/></g></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2.4"/><rect x="13" y="13" width="8" height="8" rx="2.4"/><rect x="13" y="3" width="8" height="8" rx="2.4" opacity=".45"/></g><path d="M7 11v2.5a3.5 3.5 0 0 0 3.5 3.5H13" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12.5 4 4 9-9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+</svg>
+  <nav class="nav" aria-label="Principal">
     <a class="logo" href="#top">jpena dev<i>.</i></a>
-    <a class="nav-cta" href="#contacto">Contacto</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#automatizar">Automatizaciones</a>
+      <a href="#rubros">Para tu negocio</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="solo-movil" href="#contacto">Contacto</a>
+      <a class="btn solo-movil menu-wa" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribime por WhatsApp</a>
+    </div>
+    <div class="nav-der">
+      <a class="nav-cta" href="#contacto">Contacto</a>
+      <button class="hamb" id="hamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
   </nav>
 
   <header class="hero" id="top">
-    <p class="hi reveal"><b>¡Hola! Soy Juan Manuel Pena</b>Desarrollador de software: páginas web y automatizaciones</p>
-    <h1 data-split>Mirá lo que se puede <em>armar</em></h1>
-    <p class="lead reveal">Si llegaste hasta acá, de algún modo me encontraste. Estos son algunos sitios que hice para emprendimientos y negocios: <b>tocá cualquiera para verlo en vivo.</b></p>
-    <a class="btn pop reveal" href="#contacto">Quiero el mío</a>
+    <h1 class="kinetic" aria-label="Páginas web y automatizaciones para tu negocio">Páginas web y automatizaciones para tu <em>negocio</em></h1>
+    <p class="lead reveal">Armo la web de tu negocio y hago que lo repetitivo se haga solo: los pedidos, los turnos y las preguntas de siempre.</p>
+    <div class="hero-btns reveal">
+      <a class="btn" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Contame de tu negocio</a>
+      <a class="btn ghost" href="#automatizar">Ver cómo funciona</a>
+    </div>
     <div class="fan reveal" aria-hidden="true">
-      <div class="win f1"><div class="bar"><i></i><i></i><i></i></div><img src="img/alabrava-compu.webp" alt="" width="960" height="600" /></div>
-      <div class="win f3"><div class="bar"><i></i><i></i><i></i></div><img src="img/astur-compu.webp" alt="" width="960" height="600" /></div>
-      <div class="win f2"><div class="bar"><i></i><i></i><i></i><span>migajass.netlify.app</span></div><img src="img/migaja-compu.webp" alt="" width="960" height="600" /></div>
+      <div class="win f1"><img src="img/alabrava-compu.webp" alt="" width="960" height="600" /></div>
+      <div class="win f3"><img src="img/astur-compu.webp" alt="" width="960" height="600" /></div>
+      <div class="win f2"><img src="img/migaja-compu.webp" alt="" width="960" height="600" /></div>
     </div>
   </header>
 
-
   <main>
+    <section class="auto2" id="automatizar">
+      <div class="head">
+        <h2 data-split>¿Qué es una <em>automatización?</em></h2>
+        <p class="lead reveal">Es una regla que trabaja por vos. Cuando pasa algo, como un mensaje nuevo o un pedido, los pasos que hoy hacés a mano se hacen solos.</p>
+      </div>
+      <div class="flowbox reveal">
+        <div class="ejemplos" role="tablist" aria-label="Ejemplos de automatización" id="ejemplos"></div>
+        <div class="flow" id="flow">
+          <svg class="beams" id="beams" aria-hidden="true"></svg>
+          <div class="col fuentes">
+            <div class="node" data-node="wa"><span class="node-ico n-wa"><svg><use href="#i-wa"/></svg></span><span class="lbl-l">WhatsApp</span><span class="lbl-s">WhatsApp</span></div>
+            <div class="node" data-node="ig"><span class="node-ico n-ig"><svg><use href="#i-ig"/></svg></span><span class="lbl-l">Instagram</span><span class="lbl-s">Instagram</span></div>
+            <div class="node" data-node="web"><span class="node-ico n-web"><svg><use href="#i-web"/></svg></span><span class="lbl-l">Tu web</span><span class="lbl-s">Tu web</span></div>
+          </div>
+          <div class="hub" id="hub"><svg><use href="#i-flow"/></svg><span>Tu automatización</span></div>
+          <div class="col salidas">
+            <div class="node" data-node="sheet"><span class="node-ico n-sheet"><svg><use href="#i-sheet"/></svg></span><span class="lbl-l">Google Sheets</span><span class="lbl-s">Sheets</span></div>
+            <div class="node" data-node="cal"><span class="node-ico n-cal"><svg><use href="#i-cal"/></svg></span><span class="lbl-l">Google Calendar</span><span class="lbl-s">Calendar</span></div>
+            <div class="node" data-node="wa2"><span class="node-ico n-wa2"><svg><use href="#i-wa"/></svg></span><span class="lbl-l">Aviso por WhatsApp</span><span class="lbl-s">WhatsApp</span></div>
+            <div class="node" data-node="mail"><span class="node-ico n-mail"><svg><use href="#i-mail"/></svg></span><span class="lbl-l">Gmail</span><span class="lbl-s">Gmail</span></div>
+          </div>
+          <div class="card-flow" id="cardFlow" aria-live="polite">
+            <div class="cf-head"><b id="cfNombre"></b><small id="cfDisparo"></small></div>
+            <ol id="cfPasos"></ol>
+          </div>
+        </div>
+        <p class="flow-nota">Las armo con n8n y se conectan con lo que ya usás: WhatsApp, Instagram, Gmail, Google Sheets y Google Calendar.</p>
+      </div>
+    </section>
+
+    <section class="rubros" id="rubros">
+      <div class="head">
+        <h2 data-split>¿Qué te armo según tu <em>negocio?</em></h2>
+        <p class="lead reveal">Elegí tu rubro y mirá qué te resolvería. Los ejemplos son de proyectos que ya están funcionando.</p>
+      </div>
+      <div class="rtabs reveal" role="tablist" aria-label="Rubros"><button type="button" class="rtab" role="tab" id="t-gastro" aria-controls="p-gastro" aria-selected="true" tabindex="0">Gastronomía</button><button type="button" class="rtab" role="tab" id="t-turnos" aria-controls="p-turnos" aria-selected="false" tabindex="-1">Servicios con turno</button><button type="button" class="rtab" role="tab" id="t-tienda" aria-controls="p-tienda" aria-selected="false" tabindex="-1">Tiendas y emprendimientos</button><button type="button" class="rtab" role="tab" id="t-reservas" aria-controls="p-reservas" aria-selected="false" tabindex="-1">Locales con reservas</button></div>
+      <div class="rpanels reveal">
+      <div class="rpanel" role="tabpanel" id="p-gastro" aria-labelledby="t-gastro">
+        <div class="rtext">
+          <p class="who">Pizzerías, hamburgueserías, rotiserías y cafeterías.</p>
+          <p class="prob">Los pedidos llegan por WhatsApp de a pedacitos y en hora pico alguno se pierde.</p>
+          <p class="te">Te armo:</p>
+          <ul class="checks"><li><svg><use href="#i-check"/></svg>Una carta online con fotos, tamaños y precios.</li><li><svg><use href="#i-check"/></svg>Un carrito donde el cliente arma su pedido: la pizza de 8 o de 12 porciones, los gustos, las empanadas.</li><li><svg><use href="#i-check"/></svg>El pedido te llega completo por WhatsApp y queda anotado en una planilla.</li></ul>
+          <a class="btn" data-wa data-msg="Hola Juan! Tengo un negocio de gastronomía y me interesa una carta online con pedidos por WhatsApp." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero esto para mi negocio</a>
+        </div>
+        <figure class="rphone"><div class="phone big"><img src="img/migaja-celu.webp" alt="Migaja Cookies: arman su caja y la piden por WhatsApp." width="390" height="844" loading="lazy"></div><figcaption>Migaja Cookies: arman su caja y la piden por WhatsApp.</figcaption></figure>
+      </div>
+      <div class="rpanel" role="tabpanel" id="p-turnos" aria-labelledby="t-turnos" hidden>
+        <div class="rtext">
+          <p class="who">Peluquerías, barberías, estética, lubricentros, talleres y consultorios.</p>
+          <p class="prob">Coordinás turnos por mensaje mientras trabajás, y siempre hay alguno que se olvida y no viene.</p>
+          <p class="te">Te armo:</p>
+          <ul class="checks"><li><svg><use href="#i-check"/></svg>Un link en tu Instagram para elegir servicio, día y horario.</li><li><svg><use href="#i-check"/></svg>Tu agenda del día ordenada, con nombre y servicio de cada cliente.</li><li><svg><use href="#i-check"/></svg>Un recordatorio automático el día anterior al turno.</li></ul>
+          <a class="btn" data-wa data-msg="Hola Juan! Tengo un negocio con turnos y me interesa que mis clientes puedan reservar solos." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero esto para mi negocio</a>
+        </div>
+        <figure class="rphone"><div class="phone big"><img src="img/astur-celu.webp" alt="Astur Lubricentro: turnos online que llegan por WhatsApp." width="390" height="844" loading="lazy"></div><figcaption>Astur Lubricentro: turnos online que llegan por WhatsApp.</figcaption></figure>
+      </div>
+      <div class="rpanel" role="tabpanel" id="p-tienda" aria-labelledby="t-tienda" hidden>
+        <div class="rtext">
+          <p class="who">Ropa, accesorios, mates, velas, impresiones 3D.</p>
+          <p class="prob">Contestás "¿precio?" veinte veces por día y el catálogo de WhatsApp queda viejo.</p>
+          <p class="te">Te armo:</p>
+          <ul class="checks"><li><svg><use href="#i-check"/></svg>Un catálogo propio que actualizás cuando quieras.</li><li><svg><use href="#i-check"/></svg>Pedidos por WhatsApp con el producto y la cantidad ya indicados.</li><li><svg><use href="#i-check"/></svg>Un link para tu bio de Instagram y de TikTok.</li></ul>
+          <a class="btn" data-wa data-msg="Hola Juan! Tengo un emprendimiento y me interesa un catálogo online para vender por WhatsApp." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero esto para mi negocio</a>
+        </div>
+        <figure class="rphone"><div class="phone big"><img src="img/vero-celu.webp" alt="Verónica Wolk: su catálogo completo, siempre al día." width="390" height="844" loading="lazy"></div><figcaption>Verónica Wolk: su catálogo completo, siempre al día.</figcaption></figure>
+      </div>
+      <div class="rpanel" role="tabpanel" id="p-reservas" aria-labelledby="t-reservas" hidden>
+        <div class="rtext">
+          <p class="who">Cybers, salones, canchas y bares.</p>
+          <p class="prob">Las reservas se anotan en un cuaderno o quedan en el chat, y a veces se pisan.</p>
+          <p class="te">Te armo:</p>
+          <ul class="checks"><li><svg><use href="#i-check"/></svg>Reservas online con los horarios disponibles.</li><li><svg><use href="#i-check"/></svg>Precios y promos siempre a la vista.</li><li><svg><use href="#i-check"/></svg>Un aviso automático cada vez que entra una reserva.</li></ul>
+          <a class="btn" data-wa data-msg="Hola Juan! Tengo un local con reservas y me interesa que se puedan reservar online." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero esto para mi negocio</a>
+        </div>
+        <figure class="rphone"><div class="phone big"><img src="img/cyber-celu.webp" alt="Innova Cyber Café: precios a la vista y reserva de máquina." width="390" height="844" loading="lazy"></div><figcaption>Innova Cyber Café: precios a la vista y reserva de máquina.</figcaption></figure>
+      </div>
+      </div>
+    </section>
+
+    <section class="bento-sec" id="extras">
+      <div class="head">
+        <h2 data-split>Lo que le puedo sumar a tu <em>web</em></h2>
+      </div>
+      <div class="bento">
+        <article class="tile t-wide reveal">
+          <div class="mini mini-cart">
+            <p class="cart-tit">Tu pedido</p>
+            <div class="cart-item"><span>1 x Pizza muzzarella, 8 porciones</span><b>$ 12.000</b></div>
+            <div class="cart-item"><span>6 x Empanadas de carne</span><b>$ 9.300</b></div>
+            <div class="cart-total"><span>Total</span><b>$ 21.300</b></div>
+            <span class="cart-btn"><svg><use href="#i-wa"/></svg>Enviar pedido por WhatsApp</span>
+          </div>
+          <h3>Pedidos por WhatsApp, ya armados</h3>
+          <p>El cliente elige en tu web y te llega un mensaje claro, sin ir preguntando gusto por gusto.</p>
+        </article>
+        <article class="tile reveal">
+          <div class="mini mini-slots"><span>10:00</span><span class="off">11:00</span><span class="on">12:30</span><span>15:00</span><span class="off">16:30</span><span>18:00</span></div>
+          <h3>Turnos online</h3>
+          <p>Ven los horarios libres y reservan solos.</p>
+        </article>
+        <article class="tile reveal">
+          <div class="mini mini-chat"><p class="in">¿Hasta qué hora abren hoy?</p><p class="out">¡Hola! Hoy abrimos hasta las 20 h. Estamos en Av. Rivadavia 1234.</p></div>
+          <h3>Respuestas automáticas</h3>
+          <p>Las preguntas de siempre se contestan solas, a cualquier hora.</p>
+        </article>
+        <article class="tile t-wide reveal">
+          <div class="mini mini-tabla" id="tabla">
+            <div class="fila th"><span>Hora</span><span>Cliente</span><span>Pedido</span><span>Total</span></div>
+            <div class="fila"><span>20:14</span><span>Lucía</span><span>2 x Muzzarella</span><span>$ 24.000</span></div>
+            <div class="fila"><span>20:21</span><span>Martín</span><span>12 empanadas</span><span>$ 18.600</span></div>
+            <div class="fila"><span>20:32</span><span>Sofía</span><span>1 x Fugazzeta</span><span>$ 13.500</span></div>
+          </div>
+          <h3>Una planilla que se llena sola</h3>
+          <p>Cada pedido o reserva queda anotado con fecha, cliente y total. A fin de mes sabés qué vendiste.</p>
+        </article>
+        <article class="tile reveal">
+          <div class="mini mini-noti"><b>Recordatorio</b>Mañana a las 15:00 tenés turno para corte. ¡Te esperamos!</div>
+          <h3>Recordatorios</h3>
+          <p>Un mensaje el día anterior y menos turnos perdidos.</p>
+        </article>
+        <article class="tile t-wide reveal">
+          <div class="mini mini-google"><small>tunegocio.com.ar</small><b>Tu Negocio | Ramos Mejía</b><span>Abierto · Cierra 20 h · Pedidos por WhatsApp</span></div>
+          <h3>Que te encuentren en Google</h3>
+          <p>Tu web preparada para aparecer cuando te buscan por nombre o por zona.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="projects" id="proyectos" aria-label="Proyectos">
       <div class="head">
-        <p class="pill pop reveal">Proyectos</p>
         <h2 data-split>Sitios que ya están <em>online</em></h2>
+        <p class="lead reveal">Tocá cualquiera para verlo en vivo.</p>
       </div>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>asturlubricentro.com</span></div><img src="img/astur-compu.webp" alt="Astur Lubricentro en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/astur-celu.webp" alt="Astur Lubricentro en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>asturlubricentro.com</span></div><img src="img/astur-compu.webp" alt="Astur Lubricentro en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/astur-celu.webp" alt="Astur Lubricentro en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">01 · Lubricentro · Villa Sarmiento</p>
           <h3>Astur Lubricentro</h3>
@@ -53,7 +206,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>migajass.netlify.app</span></div><img src="img/migaja-compu.webp" alt="Migaja Cookies en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/migaja-celu.webp" alt="Migaja Cookies en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>migajass.netlify.app</span></div><img src="img/migaja-compu.webp" alt="Migaja Cookies en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/migaja-celu.webp" alt="Migaja Cookies en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">02 · Cookies artesanales</p>
           <h3>Migaja Cookies</h3>
@@ -63,7 +216,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>alabrava.netlify.app</span></div><img src="img/alabrava-compu.webp" alt="Ala Brava en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/alabrava-celu.webp" alt="Ala Brava en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>alabrava.netlify.app</span></div><img src="img/alabrava-compu.webp" alt="Ala Brava en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/alabrava-celu.webp" alt="Ala Brava en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">03 · Alitas · Palermo</p>
           <h3>Ala Brava</h3>
@@ -73,7 +226,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>aufourenchante.netlify.app</span></div><img src="img/aufore-compu.webp" alt="Au Four Enchanté en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/aufore-celu.webp" alt="Au Four Enchanté en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>aufourenchante.netlify.app</span></div><img src="img/aufore-compu.webp" alt="Au Four Enchanté en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/aufore-celu.webp" alt="Au Four Enchanté en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">04 · Pastelería · Bogotá</p>
           <h3>Au Four Enchanté</h3>
@@ -83,7 +236,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>soyverowolk.netlify.app</span></div><img src="img/vero-compu.webp" alt="Verónica Wolk en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/vero-celu.webp" alt="Verónica Wolk en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>soyverowolk.netlify.app</span></div><img src="img/vero-compu.webp" alt="Verónica Wolk en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/vero-celu.webp" alt="Verónica Wolk en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">05 · Accesorios unisex</p>
           <h3>Verónica Wolk</h3>
@@ -93,7 +246,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>innovacybercafe.com.ar</span></div><img src="img/cyber-compu.webp" alt="Innova Cyber Café en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/cyber-celu.webp" alt="Innova Cyber Café en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>innovacybercafe.com.ar</span></div><img src="img/cyber-compu.webp" alt="Innova Cyber Café en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/cyber-celu.webp" alt="Innova Cyber Café en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">06 · Cyber gamer · Villa Crespo</p>
           <h3>Innova Cyber Café</h3>
@@ -103,7 +256,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>droppi-vei.netlify.app</span></div><img src="img/droppi-compu.webp" alt="Droppi en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/droppi-celu.webp" alt="Droppi en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>droppi-vei.netlify.app</span></div><img src="img/droppi-compu.webp" alt="Droppi en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/droppi-celu.webp" alt="Droppi en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">07 · Salud · Buenos Aires</p>
           <h3>Droppi</h3>
@@ -113,7 +266,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>wallet-diet.netlify.app</span></div><img src="img/wallet-compu.webp" alt="Wallet Diet en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/wallet-celu.webp" alt="Wallet Diet en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>wallet-diet.netlify.app</span></div><img src="img/wallet-compu.webp" alt="Wallet Diet en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/wallet-celu.webp" alt="Wallet Diet en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">08 · App de finanzas</p>
           <h3>Wallet Diet</h3>
@@ -123,7 +276,7 @@
       </article>
 
       <article class="project">
-        <div class="shots reveal"><div class="win"><div class="bar"><i></i><i></i><i></i><span>portfolio-pena.framer.website</span></div><img src="img/pena-compu.webp" alt="Portfolio de Juan Manuel Pena en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/pena-celu.webp" alt="Portfolio en el celular" width="390" height="844" loading="lazy" /></div></div>
+        <div class="shots reveal"><div class="win"><div class="bar"><span>portfolio-pena.framer.website</span></div><img src="img/pena-compu.webp" alt="Portfolio de Juan Manuel Pena en la compu" width="960" height="600" loading="lazy" /></div><div class="phone"><img src="img/pena-celu.webp" alt="Portfolio en el celular" width="390" height="844" loading="lazy" /></div></div>
         <div class="info reveal">
           <p class="num">09 · Mi portfolio</p>
           <h3>Juan Manuel Pena</h3>
@@ -133,52 +286,64 @@
       </article>
     </section>
 
-    <section class="services">
-      <p class="pill pop reveal">¿Qué te puedo armar?</p>
-      <h2 data-split>Tu web, a tu <em>medida.</em></h2>
-      <div class="svc">
-        <div class="card blue reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M3 8.5h18M8 21h8"/></svg></span>
-          <h3>Páginas web a medida</h3>
-          <p>Con tu estilo, rápidas y pensadas para el celu, para que tu negocio llegue a más personas.</p>
+    <section class="pasos-sec" id="como-trabajo">
+      <div class="pasos-sticky">
+        <div class="head">
+          <h2 data-split>Cómo <em>trabajamos</em></h2>
         </div>
-        <div class="card ink reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
-          <h3>Automatizaciones</h3>
-          <p>Mensajes, pedidos o planillas: lo repetitivo, que se haga solo y te deje más tiempo.</p>
+        <div class="pasos-ventana">
+          <div class="pasos-track" id="pasosTrack">
+            <article class="paso">
+              <div class="mini mini-chat"><p class="in">Hola Juan, tengo una pizzería y quiero que me pidan por la web.</p><p class="out">¡Buenísimo! Contame cómo te llegan hoy los pedidos.</p></div>
+              <p class="paso-n">Paso 1 de 4</p>
+              <h3>Charlamos</h3>
+              <p>Me contás por WhatsApp qué vendés, cómo te llegan los pedidos y qué te come más tiempo. Son quince minutos y no tenés que preparar nada.</p>
+            </article>
+            <article class="paso">
+              <div class="mini mini-preview"><span class="pv-url">tunegocio.com.ar</span><span class="pv-a"></span><span class="pv-b"></span><span class="pv-c"></span><span class="pv-btn"></span></div>
+              <p class="paso-n">Paso 2 de 4</p>
+              <h3>Vista previa sin costo</h3>
+              <p>Te armo la portada con tu logo y tus colores, para que veas cómo quedaría antes de decidir.</p>
+            </article>
+            <article class="paso">
+              <div class="mini mini-avance"><div class="av"><span>Diseño</span><i class="ok"></i></div><div class="av"><span>Carta y carrito</span><i class="ok"></i></div><div class="av"><span>Pruebas en el celular</span><i class="va"></i></div><div class="barra"><span></span></div></div>
+              <p class="paso-n">Paso 3 de 4</p>
+              <h3>La armamos</h3>
+              <p>Te paso las fechas antes de arrancar. Una landing lleva pocos días y una web completa, un par de semanas.</p>
+            </article>
+            <article class="paso">
+              <div class="mini mini-online"><span class="on-check"><svg><use href="#i-check"/></svg></span><b>tunegocio.com.ar</b><span>Publicada y funcionando</span></div>
+              <p class="paso-n">Paso 4 de 4</p>
+              <h3>Queda funcionando</h3>
+              <p>La publicamos, la probamos juntos en tu celular y te muestro cómo cambiar precios y productos.</p>
+            </article>
+          </div>
         </div>
+        <div class="pasos-prog" aria-hidden="true"><span id="pasosProg"></span></div>
       </div>
-      <p class="lead note reveal">Todas las páginas que hago son <b>a medida</b>: nada de plantillas, cada una se arma pensando en tu negocio.</p>
+    </section>
 
-      <div class="auto">
-        <p class="pill pop reveal">Automatizaciones</p>
-        <h2 data-split>¿Hacés siempre lo <em>mismo?</em></h2>
-        <p class="lead reveal">Si en tu laburo hay tareas que se repiten todos los días, las podemos automatizar juntos para que ahorres tiempo y llegues a mejores resultados. Algunas ideas:</p>
-        <ul class="ideas">
-          <li class="reveal"><b>Respuestas automáticas</b>Las preguntas de siempre (precios, horarios, envíos, medios de pago) se contestan solas por WhatsApp o Instagram.</li>
-          <li class="reveal"><b>Recordatorios de turnos</b>Un mensaje automático el día antes para que nadie se olvide de su turno o reserva.</li>
-          <li class="reveal"><b>Pedidos ordenados</b>Cada pedido que entra se anota solo en una planilla y te llega un aviso.</li>
-          <li class="reveal"><b>Seguimiento de clientes</b>Después de una compra, un mensaje para agradecer, pedir una reseña o avisar de una promo.</li>
-          <li class="reveal"><b>Presupuestos al toque</b>El cliente completa un formulario y le llega el presupuesto armado, sin que lo hagas a mano.</li>
-          <li class="reveal"><b>Avisos de stock</b>Cuando un producto se está por agotar, te enterás antes de quedarte sin nada.</li>
-        </ul>
-        <p class="lead reveal">¿Se te ocurre otra tarea que te come tiempo? <b>Contámela y vemos cómo automatizarla.</b></p>
+    <section class="faq" id="preguntas">
+      <div class="head">
+        <h2 data-split>Preguntas <em>frecuentes</em></h2>
+      </div>
+      <div class="faq-list">
+        <details class="reveal"><summary>¿Cuánto sale una web?</summary><p>Depende de lo que necesites: no es lo mismo una landing que una web con carta y pedidos. Me contás tu idea y te paso un precio cerrado antes de empezar.</p></details>
+        <details class="reveal"><summary>¿Tengo que pagar algo todos los meses?</summary><p>No es obligatorio. La web se puede publicar sin costo mensual. Si querés un dominio propio, como tunegocio.com.ar, se paga una vez por año. El mantenimiento es opcional.</p></details>
+        <details class="reveal"><summary>¿Puedo cambiar precios o productos yo mismo?</summary><p>Sí. Te dejo una forma simple de actualizarlos, por ejemplo desde una planilla de Google, sin tocar código.</p></details>
+        <details class="reveal"><summary>¿Necesito saber de tecnología?</summary><p>No. Vos me contás cómo trabajás y yo me encargo de lo técnico. Al final te muestro cómo usar todo.</p></details>
+        <details class="reveal"><summary>¿Qué necesito para empezar?</summary><p>Tu logo, fotos de tus productos o de tu local y la información de tu negocio: horarios, dirección y formas de pago.</p></details>
+        <details class="reveal"><summary>¿Trabajás con negocios de otros países?</summary><p>Sí. Trabajo a distancia por WhatsApp y videollamada, y armo la web con las formas de pago de cada país.</p></details>
       </div>
     </section>
 
     <section class="contact" id="contacto">
       <div class="panel reveal">
         <h2 data-split><span class="q">¿</span><em>Hablamos</em><span class="q">?</span></h2>
-        <p class="lead">Contame de tu emprendimiento y aprovechá las promos de Black Friday.</p>
+        <p class="lead">Contame de tu negocio y te muestro una vista previa de tu web sin costo.</p>
         <div class="actions">
-          <a class="btn white big" data-wa href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>
-            Escribime por WhatsApp
-          </a>
-          <a class="ig" href="https://www.instagram.com/jpena.dev/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="dot" cx="17.4" cy="6.6" r="1.1"/></svg>
-            <span>Seguime en Instagram<b>@jpena.dev</b></span>
-          </a>
+          <a class="btn white big" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribime por WhatsApp</a>
+          <a class="ig" href="https://www.instagram.com/jpena.dev/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span>Seguime en Instagram<b>@jpena.dev</b></span></a>
         </div>
       </div>
     </section>
@@ -188,5 +353,16 @@
     <a class="logo" href="#top">jpena dev<i>.</i></a>
     <p>Juan Manuel Pena · Webs y automatizaciones</p>
   </footer>
+  <script type="application/json" id="datosEjemplos">[
+  {"id":"pedido","nombre":"Pedido de pizzería","fuentes":["web","wa"],"salidas":["sheet","wa2"],
+   "disparo":"Llega un pedido desde la carta de tu web",
+   "pasos":["Se anota solo en la planilla de pedidos","Te avisa al celular con el detalle","Le confirma al cliente por WhatsApp"]},
+  {"id":"turno","nombre":"Turno de peluquería","fuentes":["ig","web"],"salidas":["cal","wa2"],
+   "disparo":"Alguien reserva un turno desde tu Instagram",
+   "pasos":["Se agenda en tu Google Calendar","Al cliente le llega la confirmación","Un día antes, recordatorio automático"]},
+  {"id":"consulta","nombre":"Pregunta de siempre","fuentes":["wa","ig"],"salidas":["wa2","mail"],
+   "disparo":"Te escriben: \u00bfhasta qu\u00e9 hora abren?",
+   "pasos":["Reconoce la pregunta","Responde con horarios y ubicación","Si es otra cosa, te la pasa a vos"]}
+]</script>
 </body>
 </html>
