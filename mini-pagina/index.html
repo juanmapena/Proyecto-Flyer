@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>jpena dev.</title>
+  <title>Juan Manuel Pena | Páginas web y automatizaciones</title>
   <meta name="description" content="Páginas web a medida y automatizaciones para negocios y emprendimientos: cartas con pedidos por WhatsApp, turnos online, catálogos y respuestas automáticas." />
-  <meta name="theme-color" content="#F6F7FB" />
+  <meta name="theme-color" content="#E3E3E3" />
   <meta property="og:title" content="Webs y automatizaciones para tu negocio" />
   <meta property="og:description" content="Cartas con pedidos por WhatsApp, turnos online, catálogos y respuestas automáticas. Mirá proyectos reales y consultame." />
   <meta property="og:image" content="img/cyber-compu.webp" />
@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="style.css" />
   <script src="config.js" defer></script>
   <script src="main.js" defer></script>
+  <script src="extra.js" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -29,34 +30,34 @@
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12.5 4 4 9-9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
 </svg>
-  <nav class="nav" aria-label="Principal">
-    <a class="logo" href="#top">jpena dev<i>.</i></a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a class="logo" href="#top">jpena dev.</a>
     <div class="nav-links" id="navLinks">
       <a href="#automatizar">Automatizaciones</a>
       <a href="#rubros">Para tu negocio</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#preguntas">Preguntas</a>
       <a class="solo-movil" href="#contacto">Contacto</a>
-      <a class="btn solo-movil menu-wa" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribime por WhatsApp</a>
+      <a class="btn solo-movil menu-wa" data-wa href="#" target="_blank" rel="noopener">Contactame</a>
     </div>
     <div class="nav-der">
-      <a class="nav-cta" href="#contacto">Contacto</a>
+      <a class="nav-cta" data-wa href="#" target="_blank" rel="noopener">Contactame</a>
       <button class="hamb" id="hamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
   </nav>
 
   <header class="hero" id="top">
-    <h1 class="kinetic" aria-label="Páginas web y automatizaciones para tu negocio">Páginas web y automatizaciones para tu <em>negocio</em></h1>
-    <p class="lead reveal">Armo la web de tu negocio y hago que lo repetitivo se haga solo: los pedidos, los turnos y las preguntas de siempre.</p>
-    <div class="hero-btns reveal">
-      <a class="btn" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Contame de tu negocio</a>
-      <a class="btn ghost" href="#automatizar">Ver cómo funciona</a>
+    <div class="hero-foto" role="img" aria-label="Una figura desenfocada que extiende la mano hacia adelante"></div>
+    <div class="grano" aria-hidden="true"></div>
+    <h1 class="titulo">Páginas web y automatizaciones <em>para tu negocio.</em></h1>
+    <div class="hero-pie">
+      <p class="bajada">Armo la web de tu negocio y hago que lo repetitivo se haga solo: los pedidos, los turnos y las preguntas de siempre.</p>
+      <div class="hero-btns">
+        <a class="btn" data-wa href="#" target="_blank" rel="noopener">Contame de tu negocio</a>
+        <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+      </div>
     </div>
-    <div class="fan reveal" aria-hidden="true">
-      <div class="win f1"><img src="img/alabrava-compu.webp" alt="" width="960" height="600" /></div>
-      <div class="win f3"><img src="img/astur-compu.webp" alt="" width="960" height="600" /></div>
-      <div class="win f2"><img src="img/migaja-compu.webp" alt="" width="960" height="600" /></div>
-    </div>
+    <p class="hero-rol">Juan Manuel Pena</p>
   </header>
 
   <main>
@@ -145,46 +146,80 @@
         <h2 data-split>Lo que le puedo sumar a tu <em>web</em></h2>
       </div>
       <div class="bento">
-        <article class="tile t-wide reveal">
-          <div class="mini mini-cart">
-            <p class="cart-tit">Tu pedido</p>
-            <div class="cart-item"><span>1 x Pizza muzzarella, 8 porciones</span><b>$ 12.000</b></div>
-            <div class="cart-item"><span>6 x Empanadas de carne</span><b>$ 9.300</b></div>
-            <div class="cart-total"><span>Total</span><b>$ 21.300</b></div>
-            <span class="cart-btn"><svg><use href="#i-wa"/></svg>Enviar pedido por WhatsApp</span>
+        <article class="tile t-g t-oscura reveal">
+          <div class="tile-txt">
+            <h3>Que te encuentren en Google</h3>
+            <p>Tu web preparada para aparecer cuando te buscan, desde tu barrio o desde cualquier parte del mundo.</p>
           </div>
-          <h3>Pedidos por WhatsApp, ya armados</h3>
-          <p>El cliente elige en tu web y te llega un mensaje claro, sin ir preguntando gusto por gusto.</p>
+          <div class="vis vis-planeta"><div class="globo">
+            <img src="img/planeta.webp" alt="" width="1000" height="758" loading="lazy">
+            <div class="pin">
+              <div class="resultado"><small>tunegocio.com.ar</small><b>Tu Negocio | Ramos Mejía</b><span>Abierto · Pedidos por WhatsApp</span></div>
+              <i></i>
+            </div>
+          </div></div>
         </article>
-        <article class="tile reveal">
-          <div class="mini mini-slots"><span>10:00</span><span class="off">11:00</span><span class="on">12:30</span><span>15:00</span><span class="off">16:30</span><span>18:00</span></div>
-          <h3>Turnos online</h3>
-          <p>Ven los horarios libres y reservan solos.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="mini mini-chat"><p class="in">¿Hasta qué hora abren hoy?</p><p class="out">¡Hola! Hoy abrimos hasta las 20 h. Estamos en Av. Rivadavia 1234.</p></div>
-          <h3>Respuestas automáticas</h3>
-          <p>Las preguntas de siempre se contestan solas, a cualquier hora.</p>
-        </article>
-        <article class="tile t-wide reveal">
-          <div class="mini mini-tabla" id="tabla">
-            <div class="fila th"><span>Hora</span><span>Cliente</span><span>Pedido</span><span>Total</span></div>
-            <div class="fila"><span>20:14</span><span>Lucía</span><span>2 x Muzzarella</span><span>$ 24.000</span></div>
-            <div class="fila"><span>20:21</span><span>Martín</span><span>12 empanadas</span><span>$ 18.600</span></div>
-            <div class="fila"><span>20:32</span><span>Sofía</span><span>1 x Fugazzeta</span><span>$ 13.500</span></div>
+        <article class="tile t-5 reveal">
+          <div class="tile-txt">
+            <h3>Pedidos por WhatsApp, ya armados</h3>
+            <p>El cliente elige en tu web y te llega un mensaje claro, sin ir preguntando gusto por gusto.</p>
           </div>
-          <h3>Una planilla que se llena sola</h3>
-          <p>Cada pedido o reserva queda anotado con fecha, cliente y total. A fin de mes sabés qué vendiste.</p>
+          <div class="vis">
+            <div class="mini mini-cart">
+              <p class="cart-tit">Tu pedido<small>6 productos</small></p>
+              <div class="cart-item"><span>Fragancia Ámbar 100 ml<small>Eau de parfum</small></span><b>$ 38.000</b></div>
+              <div class="cart-item"><span>3 x Aromatizador textil 250 ml<small>Lavanda y vainilla</small></span><b>$ 21.000</b></div>
+              <div class="cart-item"><span>2 x Vela de soja<small>Cedro y bergamota</small></span><b>$ 16.000</b></div>
+              <div class="cart-envio"><span>Envío</span><b>$ 3.500</b></div>
+              <div class="cart-total"><span>Total</span><b>$ 78.500</b></div>
+              <span class="cart-btn"><svg><use href="#i-wa"/></svg>Enviar pedido por WhatsApp</span>
+            </div>
+          </div>
         </article>
-        <article class="tile reveal">
-          <div class="mini mini-noti"><b>Recordatorio</b>Mañana a las 15:00 tenés turno para corte. ¡Te esperamos!</div>
-          <h3>Recordatorios</h3>
-          <p>Un mensaje el día anterior y menos turnos perdidos.</p>
+        <article class="tile t-5 t-turnos reveal">
+          <div class="tile-txt">
+            <h3>Turnos online</h3>
+            <p>Ven los horarios libres y reservan solos, sin llamarte.</p>
+          </div>
+          <div class="vis vis-cal">
+            <div class="cal"><img src="img/calendario.webp" alt="" width="800" height="678" loading="lazy">
+              <div class="pin-cal"><span class="dia-ok">15</span><i></i><div class="aviso"><b>Turno reservado</b><span>Jueves 15, 12:30 h</span></div></div>
+            </div>
+          </div>
         </article>
-        <article class="tile t-wide reveal">
-          <div class="mini mini-google"><small>tunegocio.com.ar</small><b>Tu Negocio | Ramos Mejía</b><span>Abierto · Cierra 20 h · Pedidos por WhatsApp</span></div>
-          <h3>Que te encuentren en Google</h3>
-          <p>Tu web preparada para aparecer cuando te buscan por nombre o por zona.</p>
+        <article class="tile t-7 reveal">
+          <div class="tile-txt">
+            <h3>Una planilla que se llena sola</h3>
+            <p>Cada pedido o reserva queda anotado con fecha, cliente y total. A fin de mes sabés qué vendiste.</p>
+          </div>
+          <div class="vis">
+            <div class="mini mini-tabla" id="tabla">
+              <div class="fila th"><span>Hora</span><span>Cliente</span><span>Pedido</span><span>Total</span></div>
+              <div class="fila"><span>20:07</span><span>Camila</span><span>1 x Fragancia Cítrica</span><span>$ 36.000</span></div>
+              <div class="fila"><span>20:14</span><span>Lucía</span><span>1 x Fragancia Ámbar</span><span>$ 38.000</span></div>
+              <div class="fila"><span>20:21</span><span>Martín</span><span>3 x Aromatizador</span><span>$ 21.000</span></div>
+              <div class="fila"><span>20:32</span><span>Sofía</span><span>2 x Vela de soja</span><span>$ 16.000</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="tile t-7 reveal">
+          <div class="tile-txt">
+            <h3>Respuestas automáticas</h3>
+            <p>Las preguntas de siempre se contestan solas, a cualquier hora.</p>
+          </div>
+          <div class="vis">
+            <div class="mini mini-chat"><p class="in">¿Hasta qué hora abren hoy?</p><p class="out">¡Hola! Hoy abrimos hasta las 20 h. Estamos en Av. Rivadavia 1234.</p><p class="in">¿Hacen envíos?</p><p class="out">Sí, enviamos por la zona. Podés pedir desde la web y te llega a tu casa.</p></div>
+          </div>
+        </article>
+        <article class="tile t-5 t-reloj reveal">
+          <div class="tile-txt">
+            <h3>Recordatorios</h3>
+            <p>Un mensaje el día anterior y menos turnos perdidos.</p>
+          </div>
+          <div class="vis vis-reloj">
+            <img src="img/reloj.webp" alt="" width="222" height="299" loading="lazy">
+            <div class="aviso"><b>Mañana 15:00</b><span>Tenés turno para corte.<br>¡Te esperamos!</span></div>
+          </div>
         </article>
       </div>
     </section>
@@ -339,19 +374,29 @@
 
     <section class="contact" id="contacto">
       <div class="panel reveal">
-        <h2 data-split><span class="q">¿</span><em>Hablamos</em><span class="q">?</span></h2>
-        <p class="lead">Contame de tu negocio y te muestro una vista previa de tu web sin costo.</p>
-        <div class="actions">
+        <div class="panel-arriba">
+          <p class="lead">Contame de tu negocio y te muestro una vista previa de tu web sin costo.</p>
           <a class="btn white big" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribime por WhatsApp</a>
-          <a class="ig" href="https://www.instagram.com/jpena.dev/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span>Seguime en Instagram<b>@jpena.dev</b></span></a>
         </div>
+        <div class="panel-titulo"><h2 class="panel-fit">¿<em>Hablamos?</em></h2></div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <a class="logo" href="#top">jpena dev<i>.</i></a>
-    <p>Juan Manuel Pena · Webs y automatizaciones</p>
+  <footer class="footer">
+    <div class="f-info">
+      <div class="f-marca"><a class="logo" href="#top">jpena dev.</a><p>Páginas web y automatizaciones para tu negocio.</p></div>
+      <nav class="f-col" aria-label="Secciones"><h2>Secciones</h2><ul>
+        <li><a href="#automatizar">Automatizaciones</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#como-trabajo">Cómo trabajamos</a></li>
+        <li><a href="#preguntas">Preguntas</a></li></ul></nav>
+      <div class="f-col"><h2>Contacto</h2><ul>
+        <li><a data-wa href="#" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/jpena.dev/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div class="f-col f-lugar"><h2>Dónde estoy</h2><p>Buenos Aires, Argentina.<br>Trabajo con negocios de todo el país y del exterior.</p></div>
+    </div>
+    <div class="f-franja" aria-hidden="true"><canvas id="lienzo"></canvas></div>
   </footer>
   <script type="application/json" id="datosEjemplos">[
   {"id":"pedido","nombre":"Pedido de pizzería","fuentes":["web","wa"],"salidas":["sheet","wa2"],

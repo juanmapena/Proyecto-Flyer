@@ -179,21 +179,31 @@
   const track = document.getElementById('pasosTrack');
   const prog = document.getElementById('pasosProg');
   const pasos = [...track.children];
+  const sticky = secP.querySelector('.pasos-sticky');
+  let pObjetivo = 0, pActual = 0, anim = 0, kActual = -1, anchoPrev = innerWidth;
+  // Usa la altura del bloque fijo (no la de la ventana), así no salta cuando el celular muestra u oculta la barra del navegador.
+  const medir = () => {
+    const total = secP.offsetHeight - sticky.offsetHeight;
+    pObjetivo = Math.min(1, Math.max(0, -secP.getBoundingClientRect().top / (total || 1)));
+  };
+  const pintar = () => {
+    pActual += (pObjetivo - pActual) * 0.2;
+    if (Math.abs(pObjetivo - pActual) < 0.0005) pActual = pObjetivo;
+    const extra = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+    track.style.transform = `translate3d(${Math.round(-pActual * extra)}px, 0, 0)`;
+    prog.style.width = `${Math.max(8, pActual * 100)}%`;
+    const k = Math.min(pasos.length - 1, Math.round(pActual * (pasos.length - 1)));
+    if (k !== kActual) { pasos.forEach((el, n) => el.classList.toggle('actual', n === k)); kActual = k; }
+    anim = pActual === pObjetivo ? 0 : requestAnimationFrame(pintar);
+  };
   const moverPasos = () => {
     if (reduce) return;
-    const r = secP.getBoundingClientRect();
-    const total = secP.offsetHeight - window.innerHeight;
-    const p = Math.min(1, Math.max(0, -r.top / (total || 1)));
-    const extra = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
-    track.style.transform = `translateX(${-p * extra}px)`;
-    prog.style.width = `${Math.max(8, p * 100)}%`;
-    const k = Math.min(pasos.length - 1, Math.round(p * (pasos.length - 1)));
-    pasos.forEach((el, n) => el.classList.toggle('actual', n === k));
+    medir();
+    if (!anim) anim = requestAnimationFrame(pintar);
   };
-  let rp = 0;
-  window.addEventListener('scroll', () => { cancelAnimationFrame(rp); rp = requestAnimationFrame(moverPasos); }, { passive: true });
-  window.addEventListener('resize', moverPasos);
-  moverPasos();
+  window.addEventListener('scroll', moverPasos, { passive: true });
+  window.addEventListener('resize', () => { if (innerWidth !== anchoPrev) { anchoPrev = innerWidth; moverPasos(); } });
+  medir(); pActual = pObjetivo; if (!reduce) pintar();
 
   // Tarjetas que van juntas aparecen escalonadas.
   document.querySelectorAll('.bento, .faq-list').forEach((g) => {
@@ -205,7 +215,7 @@
   const nuevaFila = () => {
     const f = document.createElement('div');
     f.className = 'fila nueva';
-    f.innerHTML = '<span>20:40</span><span>Tomás</span><span>1 x Napolitana</span><span>$ 14.200</span>';
+    f.innerHTML = '<span>20:40</span><span>Tomás</span><span>1 x Difusor de varillas</span><span>$ 18.500</span>';
     tabla.children[1].remove(); tabla.append(f);
   };
 
